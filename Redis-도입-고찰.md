@@ -2,7 +2,7 @@
 
 # Redis 도입을 고민한 이유
 
-사용자의 로그인 상태를 유지하기 위해서 **"Refresh Token"**을 적용하기로 하였습니다.
+사용자의 로그인 상태를 유지하기 위해서 _"Refresh Token"_을 적용하기로 하였습니다.
 
 Refresh Token은 통념상 어떠한 데이터도 저장하지 않습니다.
 
@@ -10,7 +10,7 @@ Refresh Token은 통념상 어떠한 데이터도 저장하지 않습니다.
 
 ## Disk vs Memory
 
-위에서 언급한 **"Refresh Token"**을 저장하는 장치는 2가지가 존재합니다.
+위에서 언급한 _"Refresh Token"_을 저장하는 장치는 2가지가 존재합니다.
 
 1. Disk
 2. Memory
@@ -47,7 +47,7 @@ Refresh Token은 통념상 어떠한 데이터도 저장하지 않습니다.
 ## Redis vs Memcached
 
 ### Redis를 선택한 가장 큰 이유
-Redis와 Memcached의 대표적인 차이점은 **"고가용성"**이라고 판단이 됩니다.
+Redis와 Memcached의 대표적인 차이점은 _"고가용성"_이라고 판단이 됩니다.
 
 Primary - Secondary 구조를 지원하기 때문입니다.
 
