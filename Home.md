@@ -2,8 +2,8 @@
 
 ## Server API
 
-|:API Name:|:Link:|
-|------|------|
+|API Name|Link|
+|:------:|:------:|
 |Login|[✅ Login](https://simyeon-workspace.notion.site/Login-29e8879af67d430c8b5069a7ac0ef51d)|
 |Refresh|[✅ Refresh](https://simyeon-workspace.notion.site/Token-Refresh-e437e767b1ff47ca9981b3886708e9cc)|
 
