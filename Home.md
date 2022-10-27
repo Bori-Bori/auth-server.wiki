@@ -10,6 +10,10 @@
 ## 서버 Architecture
 <img width="854" alt="스크린샷 2022-10-27 오전 11 16 06" src="https://user-images.githubusercontent.com/79268661/198176662-d1e6177c-59ea-47d2-b759-570ee523c3a4.png">
 
+## DB ERD
+<img width="636" alt="image" src="https://user-images.githubusercontent.com/79268661/198180126-49a0999d-7135-40d4-a3d9-636a659c3573.png">
+
+
 ## Cors
 > 미정
 
